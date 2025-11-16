@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SportsResultsNotifier": {
+      "commandName": "Project",
+      "workingDirectory": "D:\\RCAL\\workspace\\Upwork\\Sports-Results-Notifier-main"
+    }
+  }
+}
